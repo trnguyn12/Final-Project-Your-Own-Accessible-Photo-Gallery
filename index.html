@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Honkai Star Rail - Accessible Photo Gallery</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/gallery.js"></script>
+</head>
+<body onload="addTabFocus()">
+    <header> 
+      <h1>Honkai Star Rail</h1>
+      <nav>
+        <ul>
+          <li><a href="#char">Characters</a>
+              <ol>
+                  <li><a href="#ache">Acheron</a></li>
+                  <li><a href="#evan">Evanescia</a></li>
+                  <li><a href="#jing">JingYuan</a></li>
+              </ol>
+          </li>
+          <li><a href="#lc">Lightcones</a>
+              <ol>
+                  <li><a href="#achelc">Acheron's lightcone</a></li>
+                  <li><a href="#evanlc">Evanescia's lightcone</a></li>
+                  <li><a href="#jinglc">JingYuan's lightcone</a></li>
+              </ol>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+ <main>
+    <section>
+        <h2>Đây là trang web giới thiệu sơ lược về một số ít thông tin trong tựa game HONKAI STAR RAIL</h2>
+    </section>
+
+    <!-- Khung hiển thị ảnh lớn và mô tả alt khi di chuột hoặc bấm phím Tab -->
+    <div id="image">Hover over an image below to display here.</div>
+
+    <section id="char">
+      <h3>CHARACTER</h3>
+      <figure>
+        <img id="ache" src="image/ache.jpg" width="300" alt="Nhân vật Acheron thuộc nguyên tố Lôi và vận mệnh Hư Vô" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+        <figcaption>Acheron</figcaption>
+      </figure>
+      <figure>
+        <img id="evan" src="image/evan.jpg" width="300" alt="Nhân vật Evanescia trong tựa game Honkai Star Rail" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+        <figcaption>Evanescia</figcaption>
+      </figure>
+      <figure>
+        <img id="jing" src="image/jingyuan.jpg" width="300" alt="Tướng quân JingYuan thuộc nguyên tố Lôi và vận mệnh Tri Thức" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+        <figcaption>JingYuan</figcaption>
+      </figure>
+    </section>
+
+    <section id="lc">
+      <h3>LIGHTCONE</h3>
+      <figure>
+        <img id="achelc" src="image/achelc.jpg" width="200" alt="Nón ánh sáng trấn phái của nhân vật Acheron" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+        <figcaption>Acheron's lightcone</figcaption>
+      </figure>
+      <figure>
+        <img id="evanlc" src="image/evanlc.jpg" width="200" alt="Nón ánh sáng trấn phái của nhân vật Evanescia" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+        <figcaption>Evanescia's lightcone</figcaption>
+      </figure>
+      <figure>
+        <img id="jinglc" src="image/jinglc.jpg" width="200" alt="Nón ánh sáng trấn phái của tướng quân JingYuan" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+        <figcaption>JingYuan's lightcone</figcaption>
+      </figure>
+    </section>
+ </main>
+
+ <p style="font-size: 30px;">Honkai: Star Rail</p>
+ <p style="font-size: 20px;">là tựa game nhập vai chiến thuật theo lượt (turn-based RPG) mang phong cách giả tưởng vũ trụ, được phát triển bởi HoYoverse. Trong game, người chơi nhập vai "Nhà Khai Phá" (Trailblazer), bước lên con tàu vũ trụ Astral Express để du hành qua các thế giới xa xôi, giải mã bí ẩn về hạt nhân hiểm họa Stellaron và kết nối các văn minh trong dải ngân hà.
+
+ Trò chơi gây ấn tượng mạnh nhờ đồ họa 3D chuẩn phong cách anime, âm thanh được đầu tư chỉn chu cùng cốt truyện viễn tưởng có chiều sâu. Lối chơi tập trung vào khả năng tư duy chiến thuật thông qua việc sắp xếp đội hình, phối hợp giữa các Vận Mệnh (Path) và Thuộc Tính để đánh vào điểm yếu của kẻ địch. Với hệ thống nhân vật đa dạng cùng cơ chế gacha hấp dẫn, Honkai: Star Rail đã nhanh chóng trở thành một trong những tựa game nhập vai thành công bậc nhất trên di động, PC và PlayStation 5.</p>
+
+ <h2>Ngoài ra bạn có thể tham khảo thêm thông tin tại đây:</h2>
+ <ol>
+    <li><a href="https://hsr.hoyoverse.com/" target="_blank">Trang Chủ</a></li>
+    <li><a href="https://wiki.hoyolab.com/pc/hsr/" target="_blank">Trang tìm kiếm thông tin</a></li>
+    <li><a href="https://hsr.hoyoverse.com/ua2?lp=sr03&amp;utm_source=SEA_google_SEA_search_UA2_Brand&amp;hoyotrace_channel=ga_channel" target="_blank">Tải Game tại đây</a></li>
+ </ol>
+
+ <footer>2026 Copyright by ChonGuyn</footer>
+</body>
+</html>
